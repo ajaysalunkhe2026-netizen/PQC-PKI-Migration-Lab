@@ -1,5 +1,16 @@
 # PQC PKI Migration Lab
 
+**Status: Independent laboratory proof of concept — not a production migration platform.**
+
+This repository explores PKI migration and cryptographic algorithm retirement through a bounded, policy-gated lab.
+It includes a public algorithm-retirement policy engine and recorded policy-test output, alongside reports of local PKI/TLS experiments.
+The public clone does not contain the complete local PKI lab material required to reproduce every reported result.
+The lab is intended to document engineering behavior and limits—not certify an estate or claim production readiness.
+
+**What it demonstrates:** application-level algorithm policy decisions, a controlled signing wrapper, audit output, and documented local experiments.
+
+**What it does not claim:** complete asset discovery, global algorithm enforcement, production HSM/KMS integration, broad interoperability, production readiness, or clean-clone reproducibility of local-only reports.
+
 **A Practical Proof of Concept for Post-Quantum PKI Migration and Cryptographic Algorithm Retirement**
 
 This laboratory project explores how an organization can prepare for cryptographic algorithm retirement and transition to an approved replacement without treating algorithm migration as a simple configuration change.
